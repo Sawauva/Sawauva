@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Alexandra Uvarova 👋
 
-<!--
-**Sawauva/Sawauva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Product Manager | Project Manager | Business Analyst
 
-Here are some ideas to get you started:
+Руководитель IT-проектов и специалист по автоматизации бизнес-процессов с опытом работы в авиационной отрасли.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About me
+
+- 10 лет опыта в планировании и авиации
+- Управление командой из 10 человек
+- Разработка внутренних IT-продуктов
+- Автоматизация бизнес-процессов
+- Управление требованиями и продуктовой разработкой
+- Участие в интенсиве Школы 21
+
+## 🛠 Skills & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![BPMN](https://img.shields.io/badge/BPMN-FF9800?style=for-the-badge)
+
+### Product & Project Management
+
+Agile • Scrum • Waterfall • Roadmap • MVP • Backlog • RICE • KPI • OKR • Risk Management
+
+### Business & System Analysis
+
+BPMN • UML • CJM • RACI • Business Requirements • UAT • SQL • REST API
+
+### Development & Data
+
+Python • Flask • HTML • CSS • JavaScript • PostgreSQL • PocketBase • Power BI • Excel • Power Query • AI Tools
+
+## 📂 Portfolio
+
+Портфолио находится в процессе наполнения.
+
+Основные направления:
+- Aviation Resource Planning
+- Instructor Demand Calculation
+- Workforce Management
+- Business Process Automation
+- Data Analytics
+- AI & LLM
+- Educational Platforms
+
+## 📊 Professional focus
+
+Создаю IT-решения на стыке бизнеса, аналитики, управления командами и технологий.
